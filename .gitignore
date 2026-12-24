@@ -1,0 +1,48 @@
+# 个人实验报告与课程模板
+*.docx
+*.pdf
+
+# 根目录规范与本地备份文件
+AGENTS.md
+CLAUDE.md
+作业报告规范.json
+第七次.rar
+
+# 压缩包
+*.rar
+*.zip
+*.7z
+
+# 临时目录与编辑器配置
+_tmp/
+.vscode/
+Project Backups/
+
+# Proteus 备份与工作区
+*.pdsbak
+*.workspace
+
+# Keil 用户界面配置
+*.uvgui*
+*.uvguix*
+
+# 编译中间产物与链接输出
+*.o
+*.d
+*.crf
+*.lst
+*.m51
+*.obj
+*.lnp
+*.axf
+*.dep
+*.map
+*.plg
+*.i
+*.bak
+*.log
+*.hex.asm
+*._ia
+*.htm
+!*.build_log.htm
+Objects/*.51
